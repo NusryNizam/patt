@@ -1,13 +1,10 @@
 {
   "name": "Patt",
+  "version": 2,
   "description": "Generate vector patterns",
   "code": "/plugin.js",
   "icon": "/icon.png",
   "permissions": [
-    "page:read",
-    "content:read",
-    "file:read",
-    "selection:read",
     "content:write"
   ]
 }
